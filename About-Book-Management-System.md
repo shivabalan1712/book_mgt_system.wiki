@@ -1,0 +1,1 @@
+The **Book Management System** is a Java-based application built to manage and organize book records efficiently. It serves as a simple yet scalable solution for libraries, educational institutions, or personal collections, providing features like adding new books, updating details, searching by multiple attributes, and removing outdated entries.
